@@ -6,11 +6,11 @@ Hay una fila por video. Las tareas programadas llenan las métricas; si un dato 
 
 | ID | Fecha y hora (Bogotá) | Título fijo (gancho) | Formato | Personajes | Duración | Hipótesis que prueba | Vistas | % vista completa | Tiempo medio (s) | Me gusta | Comentarios | Compartidos | Guardados | Seguidores ganados | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TK01_preguntale_dos_veces | jue 19 nov 19:03 | Pregúntale dos veces. | Sketch de amigos + fecha (Día Internacional del Hombre) | Andrés, Mateo | 24,6 s | Emoción y fecha conmemorativa vs. humor puro | 162 |  |  | 14 | 0 | 3 |  |  | Corte 26 nov. Compartidos/vistas 1,9 %; me gusta/vistas 8,6 %. Metricool no trae alcance, % vista completa, tiempo medio, guardados ni seguidores |
-| TK02_cerebro_3am | sáb 21 nov 20:30 | Tu cerebro a las 3 a. m. | Sketch «el cerebro interrumpe» + consejo | Tú, Tu cerebro, La psicóloga | 33,8 s | El personaje «cerebro» y el humor de sobrepensar enganchan más | 193 |  |  | 12 | 0 | 0 |  |  | Corte 26 nov. Me gusta/vistas 6,2 %. Retención y guardados sin datos en Metricool |
-| TKDP_dia_psicologo | vie 20 nov 17:31 | (formato por clasificar) | Chat/sketch con voces ElevenLabs + fecha (Día del Psicólogo) — formato por clasificar | Tú, Tu amiga (por confirmar) | 38 s | Fecha conmemorativa del gremio + desmitificar | 158 |  |  | 5 | 0 | 0 |  |  | Corte 26 nov. Me gusta/vistas 3,2 % |
-| TK03_primera_cita | jue 26 nov 19:00 (programado) | Mi primera cita con el psicólogo: | Expectativa vs. realidad | Tu amiga, Tú, Psicólogo de película, La psicóloga | 28,6 s | Desmitificar la terapia con humor baja el miedo a la primera cita |  |  |  |  |  |  |  |  |  |
-| TK04_black_friday | vie 27 nov 18:00 (programado) | Black Friday después de un día pesado: | Sketch de fecha comercial + cerebro + consejo | Tú, Tu cerebro, La psicóloga | 31,4 s | Engancharse a una tendencia comercial trae alcance nuevo |  |  |  |  |  |  |  |  |  |
+| TK01_preguntale_dos_veces | jue 19 nov 19:03 | Pregúntale dos veces. | Sketch de amigos + fecha (Día Internacional del Hombre) | Andrés, Mateo | 24,6 s | Emoción y fecha conmemorativa vs. humor puro | 162 |  |  | 14 | 0 | 3 |  |  | Corte 30 nov sin cambios. Corte 26 nov. Compartidos/vistas 1,9 %; me gusta/vistas 8,6 %. Metricool no trae alcance, % vista completa, tiempo medio, guardados ni seguidores |
+| TK02_cerebro_3am | sáb 21 nov 20:30 | Tu cerebro a las 3 a. m. | Sketch «el cerebro interrumpe» + consejo | Tú, Tu cerebro, La psicóloga | 33,8 s | El personaje «cerebro» y el humor de sobrepensar enganchan más | 198 |  |  | 12 | 0 | 0 |  |  | Corte 30 nov. Me gusta/vistas 6,1 %. Retención y guardados sin datos en Metricool |
+| TKDP_dia_psicologo | vie 20 nov 17:31 | (formato por clasificar) | Chat/sketch con voces ElevenLabs + fecha (Día del Psicólogo) — formato por clasificar | Tú, Tu amiga (por confirmar) | 38 s | Fecha conmemorativa del gremio + desmitificar | 159 |  |  | 5 | 0 | 0 |  |  | Corte 30 nov. Me gusta/vistas 3,2 % |
+| TK03_primera_cita | jue 26 nov 19:02 | Mi primera cita con el psicólogo: | Expectativa vs. realidad | Tu amiga, Tú, Psicólogo de película, La psicóloga | 28,6 s | Desmitificar la terapia con humor baja el miedo a la primera cita | 175 |  |  | 9 | 0 | 0 |  |  | Corte 30 nov. Me gusta/vistas 5,1 %. Sin retención ni guardados en Metricool |
+| TK04_black_friday | vie 27 nov 18:02 | Black Friday después de un día pesado: | Sketch de fecha comercial + cerebro + consejo | Tú, Tu cerebro, La psicóloga | 31,4 s | Engancharse a una tendencia comercial trae alcance nuevo | 165 |  |  | 5 | 0 | 0 |  |  | Corte 30 nov. Me gusta/vistas 3,0 %. Sin retención ni guardados en Metricool |
 
 Los 4 videos también salen como **Reels de Instagram**: 19 nov 20:30, 21 nov 20:30, 26 nov 20:30 y 27 nov 18:00. Sirven para comparar plataformas; métricas del Reel en Metricool con network instagram, connector reels.
 
@@ -25,6 +25,13 @@ _(La tarea programada escribe aquí cada lunes.)_
 - 0 comentarios en los tres: falta una pregunta directa al final.
 - Metricool no entrega alcance, % vista completa, tiempo medio, guardados ni seguidores ganados para esta cuenta; no se pueden medir las metas de retención y guardados.
 - Una semana: sirve para descartar, no para declarar patrón. Hipótesis a seguir: lo «compartible con alguien» (amistad, pareja) gana en compartidos; videos ≤30 s.
+
+### Semana 23–29 nov (corte lun 30 nov)
+- 2 videos: TK03 primera cita 175 vistas, TK04 Black Friday 165. Mismo techo de 160–200 vistas que la semana pasada.
+- 0 compartidos y 0 comentarios en ambos (meta compartidos >1 %). Black Friday no trajo alcance extra (3 % me gusta/vistas, el más flojo junto al del Día del Psicólogo).
+- En 5 videos, solo TK01 (amigos + «pregúntale dos veces») genera compartidos. Segunda semana que lo compartible con alguien gana; si se repite la próxima semana, pasa a patrón.
+- Fechas/tendencias por sí solas (Día del Psicólogo, Black Friday) quedan descartadas como motor de alcance.
+- Metricool sigue sin traer alcance, retención ni guardados.
 
 ## Patrones vigentes
 
